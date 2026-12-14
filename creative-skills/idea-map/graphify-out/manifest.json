@@ -1,0 +1,26 @@
+{
+  "scripts/idea_map.py": {
+    "mtime": 1793107791.2540562,
+    "seen": 1793252985.5171587,
+    "ast_hash": "c40f21baa473846ce40d5a0a1c7a9cb5",
+    "semantic_hash": ""
+  },
+  "EXAMPLE.md": {
+    "mtime": 1793106605.3638277,
+    "seen": 1793252985.5171638,
+    "ast_hash": "8bf389b676fe7cd9ab769026520fbd2c",
+    "semantic_hash": ""
+  },
+  "SKILL.md": {
+    "mtime": 1793107327.113971,
+    "seen": 1793252985.517167,
+    "ast_hash": "cc18f976fe517405013d17c34fe9cfce",
+    "semantic_hash": ""
+  },
+  "references/operators.md": {
+    "mtime": 1793097095.2955527,
+    "seen": 1793252985.51717,
+    "ast_hash": "212e642194503258958600d895790a4d",
+    "semantic_hash": ""
+  }
+}
